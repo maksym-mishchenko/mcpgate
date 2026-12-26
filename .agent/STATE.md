@@ -1,4 +1,5 @@
 # State — mcpgate
+Last updated: 2026-12-26 by Claude (AGENTS.md no longer points at the deleted `docs` repo: dead memory-protocol links removed)
 Last updated: 2026-09-02 by copilot
 
 ## Done
